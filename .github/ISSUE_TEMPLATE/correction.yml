@@ -1,0 +1,39 @@
+name: "Content correction / 内容勘误"
+description: "Report a factual error, outdated information, or unclear wording. / 报告事实错误、过时信息或表述问题。"
+title: "[Correction] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the wiki. Please give enough detail to verify the issue.
+        感谢帮助改进 wiki，请尽量提供可核实的信息。
+  - type: input
+    id: file
+    attributes:
+      label: "File or page / 文件或页面"
+      description: "Filename, article title, or a link to the section. / 文件名、文章标题或段落链接。"
+      placeholder: "e.g. 01-gay-men.md -> Section title"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What is wrong? / 问题是什么？"
+      description: "Describe the error, outdated information, or unclear passage. / 请描述错误、过时信息或不清楚的地方。"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "Suggested fix / 建议修改"
+      description: "Optional. Paste suggested replacement text or a proposed change. / 可选，可贴出建议的替换文字。"
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Evidence or sources / 依据或来源"
+      description: "Optional. Only cite public sources you can verify. / 可选，请只提供可核实的公开来源。"
+    validations:
+      required: false

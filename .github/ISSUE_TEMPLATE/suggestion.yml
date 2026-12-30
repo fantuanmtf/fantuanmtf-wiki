@@ -1,0 +1,44 @@
+name: "Content suggestion / 内容建议"
+description: "Suggest a new article, section, or improvement to existing material. / 建议新增文章、章节或改进现有内容。"
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting new material for the wiki.
+        感谢为 wiki 提供内容建议。
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Topic area / 主题类别"
+      options:
+        - "Health and mental health / 身心健康"
+        - "Identity and community / 身份与社群"
+        - "Safety and privacy / 安全与隐私"
+        - "Technical guides / 技术指南"
+        - "Translation and localization / 翻译与本地化"
+        - "Other / 其他"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "What should be added or improved? / 想增加或改进什么内容？"
+      description: "Describe the topic and why it would help readers. / 请说明主题以及它对读者的帮助。"
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: "Suggested outline / 建议结构"
+      description: "Optional. Outline key sections, questions to answer, or material to avoid. / 可选，可列出重点章节、需要回答的问题或应避免的内容。"
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Sources / 参考来源"
+      description: "Optional. Only cite public sources you can verify. / 可选，请只提供可核实的公开来源。"
+    validations:
+      required: false
